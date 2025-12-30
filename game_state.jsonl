@@ -1,16 +1,3 @@
-{"timestamp": "10:58:32.961", "elapsed_s": 0, "frame": 60, "screen_size": []}
-{"timestamp": "10:58:32.990", "elapsed_s": 0, "frame": 120, "screen_size": []}
-{"timestamp": "10:58:33.014", "elapsed_s": 0, "frame": 180, "screen_size": []}
-{"timestamp": "10:58:33.037", "elapsed_s": 0, "frame": 240, "screen_size": []}
-{"timestamp": "10:58:33.060", "elapsed_s": 0, "frame": 300, "screen_size": []}
-{"timestamp": "10:58:33.084", "elapsed_s": 0, "frame": 360, "screen_size": []}
-{"timestamp": "10:58:33.107", "elapsed_s": 0, "frame": 420, "screen_size": []}
-{"timestamp": "10:58:33.129", "elapsed_s": 0, "frame": 480, "screen_size": []}
-{"timestamp": "10:58:33.152", "elapsed_s": 0, "frame": 540, "screen_size": []}
-{"timestamp": "10:58:33.174", "elapsed_s": 0, "frame": 600, "screen_size": []}
-{"timestamp": "10:58:33.216", "elapsed_s": 0, "frame": 660, "screen_size": []}
-{"timestamp": "10:58:33.243", "elapsed_s": 0, "frame": 720, "screen_size": []}
-{"timestamp": "10:58:33.266", "elapsed_s": 0, "frame": 780, "screen_size": []}
-{"timestamp": "10:58:33.289", "elapsed_s": 0, "frame": 840, "screen_size": []}
-{"timestamp": "10:58:33.316", "elapsed_s": 0, "frame": 900, "screen_size": []}
-{"timestamp": "10:58:33.344", "elapsed_s": 0, "frame": 960, "screen_size": []}
+{"timestamp": "11:10:33.747", "elapsed_s": 0, "frame": 60, "screen_size": [1280, 720]}
+{"timestamp": "11:10:34.562", "elapsed_s": 1, "frame": 120, "screen_size": [1280, 720]}
+{"timestamp": "11:10:35.302", "elapsed_s": 2, "frame": 180, "screen_size": [1280, 720]}
